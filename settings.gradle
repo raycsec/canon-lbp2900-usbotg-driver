@@ -1,0 +1,2 @@
+rootProject.name = "canon-lbp2900-usbotg-driver"
+include(":lbp2900-driver")

@@ -1,0 +1,1 @@
+-keep class io.cleanroom.lbp2900.** { *; }
